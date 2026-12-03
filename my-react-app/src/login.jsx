@@ -1,58 +1,52 @@
-import { useState } from 'react';
+import { useState } from "react";
+import "./Login.css";
 
 export default function Login({ onLoginSuccess, onBack }) {
-  const [name, setName] = useState('');
-  const [password, setPassword] = useState('');
+  const [name, setName] = useState("");
+  const [password, setPassword] = useState("");
 
   const handleSubmit = () => {
-    onLoginSuccess(name || 'User');
+    onLoginSuccess(name || "User");
   };
 
   return (
-    <div style={{ maxWidth: '360px', margin: '60px auto', fontFamily: 'sans-serif' }}>
-      <h2>Sign In to SunPeak Solar</h2>
-      <div style={{ marginBottom: '12px' }}>
-        <label>Email or Name</label>
-        <input
-          type="text"
-          value={name}
-          onChange={(e) => setName(e.target.value)}
-          style={{ width: '100%', padding: '8px', boxSizing: 'border-box' }}
-        />
+    <div className="login-page">
+      <div className="login-card">
+        <div className="login-header">
+          <h2 className="login-brand">☀️ SunPeak Solar</h2>
+          <p className="login-subtitle">Sign in to access your solar portal</p>
+        </div>
+
+        <div className="form-group">
+          <label>Email or Name</label>
+          <input
+            type="text"
+            className="form-input"
+            placeholder="Enter your name or email"
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+          />
+        </div>
+
+        <div className="form-group">
+          <label>Password</label>
+          <input
+            type="password"
+            className="form-input"
+            placeholder="Enter password"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+          />
+        </div>
+
+        <button type="button" onClick={handleSubmit} className="btn-submit">
+          Sign In
+        </button>
+
+        <button type="button" onClick={onBack} className="btn-back">
+          ← Back to Home
+        </button>
       </div>
-      <div style={{ marginBottom: '16px' }}>
-        <label>Password</label>
-        <input
-          type="password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          style={{ width: '100%', padding: '8px', boxSizing: 'border-box' }}
-        />
-      </div>
-      <button
-        type="button"
-        onClick={handleSubmit}
-        style={{
-          padding: '10px',
-          width: '100%',
-          backgroundColor: '#f59e0b',
-          color: '#fff',
-          border: 'none',
-          borderRadius: '4px',
-          cursor: 'pointer',
-          fontWeight: 'bold',
-          marginBottom: '8px'
-        }}
-      >
-        Submit
-      </button>
-      <button
-        type="button"
-        onClick={onBack}
-        style={{ padding: '8px', width: '100%', cursor: 'pointer' }}
-      >
-        Back to Home
-      </button>
     </div>
   );
 }
