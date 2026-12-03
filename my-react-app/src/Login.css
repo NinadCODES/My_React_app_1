@@ -1,105 +1,24 @@
-/* Full-screen dark slate background matching Home hero */
-.login-page {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  padding: 20px;
-}
-
-/* White centered card with amber top accent */
-.login-card {
-  background-color: #ffffff;
-  width: 100%;
-  max-width: 400px;
-  padding: 36px 32px;
-  border-radius: 14px;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
-  border-top: 5px solid #f59e0b;
-}
-
-.login-header {
+.error-msg {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  margin-bottom: 16px;
   text-align: center;
-  margin-bottom: 28px;
 }
 
-.login-brand {
-  font-size: 1.5rem;
-  font-weight: 800;
-  color: #d97706;
-  margin: 0 0 6px;
-}
-
-.login-subtitle {
-  color: #6b7280;
-  font-size: 0.95rem;
-  margin: 0;
-}
-
-.form-group {
-  margin-bottom: 18px;
-}
-
-.form-group label {
-  display: block;
+.toggle-mode {
+  text-align: center;
+  margin-top: 16px;
   font-size: 0.9rem;
-  font-weight: 600;
-  color: #374151;
-  margin-bottom: 6px;
+  color: #4b5563;
 }
 
-.form-input {
-  width: 100%;
-  padding: 11px 14px;
-  border: 1.5px solid #d1d5db;
-  border-radius: 8px;
-  font-size: 0.95rem;
-  box-sizing: border-box;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.form-input:focus {
-  outline: none;
-  border-color: #f59e0b;
-  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
-}
-
-.btn-submit {
-  width: 100%;
-  padding: 12px;
-  background: linear-gradient(135deg, #f59e0b, #d97706);
-  color: #ffffff;
-  border: none;
-  border-radius: 8px;
-  font-size: 1rem;
+.toggle-link {
+  color: #d97706;
   font-weight: 700;
   cursor: pointer;
-  margin-top: 6px;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-.btn-submit:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(217, 119, 6, 0.35);
-}
-
-.btn-back {
-  width: 100%;
-  padding: 10px;
-  background-color: transparent;
-  color: #4b5563;
-  border: 1.5px solid #e5e7eb;
-  border-radius: 8px;
-  font-size: 0.9rem;
-  font-weight: 600;
-  cursor: pointer;
-  margin-top: 12px;
-  transition: background-color 0.15s ease, color 0.15s ease;
-}
-
-.btn-back:hover {
-  background-color: #f3f4f6;
-  color: #111827;
+  margin-left: 5px;
+  text-decoration: underline;
 }
